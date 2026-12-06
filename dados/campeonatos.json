@@ -1,0 +1,13 @@
+[
+    {
+        "id": 1,
+        "nome": "brasileirao",
+        "temporada": 1,
+        "formato": "TURNO_E_RETURNO",
+        "vagas_classificacao": 20,
+        "vagas_rebaixamento": 4,
+        "equipes": [
+            1
+        ]
+    }
+]
